@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 240 14% 2%;
+    --foreground: 0 0% 100%;
+    --card: 240 10% 7%;
+    --card-foreground: 0 0% 100%;
+    --popover: 240 10% 7%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 166 100% 70%;
+    --primary-foreground: 240 14% 2%;
+    --secondary: 45 100% 65%;
+    --secondary-foreground: 240 14% 2%;
+    --muted: 240 5% 15%;
+    --muted-foreground: 0 0% 60%;
+    --accent: 240 5% 15%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 100% / 0.08;
+    --input: 0 0% 100% / 0.08;
+    --ring: 166 100% 70%;
+    --radius: 0;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  body {
+    @apply bg-[#050507] text-white antialiased;
+    font-family: 'Inter', sans-serif;
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 1.7;
+    letter-spacing: 0.01em;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+    letter-spacing: -0.01em;
+  }
+
+  ::selection {
+    background: rgba(100, 255, 218, 0.3);
+    color: #fff;
+  }
+}
+
+@layer components {
+  .font-mono-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  .section-padding {
+    @apply py-[120px] px-6;
+  }
+
+  .content-max {
+    @apply max-w-[1200px] mx-auto;
+  }
+}
